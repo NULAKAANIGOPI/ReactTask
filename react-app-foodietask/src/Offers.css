@@ -2,15 +2,10 @@
 /* Main Offer Container */
 .offers-container {
     width: 84%;
-    margin: 60px auto;
+    margin: 30px auto;
     padding: 40px;
-    background: linear-gradient(
-        to right,
-        #29231f,
-        #443126
-    );
+    background: linear-gradient( to right, #29231f, #443126 ,beige);
     border-radius: 18px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
